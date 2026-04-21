@@ -1,0 +1,8 @@
+[31m✗[39m Build failed in 1.60s
+[31merror during build:
+[31msrc/app/layouts/DashboardLayout.jsx (3:9): "PanelGroup" is not exported by "node_modules/react-resizable-panels/dist/react-resizable-panels.js", imported by "src/app/layouts/DashboardLayout.jsx".[31m
+file: [36mD:/Devendradhote001 Kodex main day33-34-spotify/src/app/layouts/DashboardLayout.jsx:3:9[31m
+[33m
+1: import React from "react";
+2: import Navbar from "../../features/dashboard/ui/components/Navbar";
+3: import { PanelGroup, 
