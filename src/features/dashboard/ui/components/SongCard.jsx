@@ -2,7 +2,7 @@ import React from "react";
 
 const SongCard = ({ song, onPlay }) => {
   return (
-    <div className="bg-[#181818] p-4 rounded-xl hover:bg-[#282828] transition-colors duration-300 cursor-pointer w-[200px] flex-shrink-0 group">
+    <div className="bg-[#181818] p-3 sm:p-4 rounded-xl hover:bg-[#282828] transition-colors duration-300 cursor-pointer w-full min-w-[140px] sm:min-w-[180px] max-w-[250px] flex-shrink-0 group">
       {/* Thumbnail */}
       <div className="relative w-full aspect-square mb-4 shadow-[0_8px_24px_rgba(0,0,0,0.5)] rounded-md overflow-hidden">
         <img

@@ -35,7 +35,7 @@ const Player = () => {
     <div className="fixed bottom-0 left-0 right-0 h-24 bg-[#181818] border-t border-[#282828] px-4 flex items-center justify-between text-white z-50">
       
       {/* Left: Song Info */}
-      <div className="flex items-center w-[30%] min-w-[180px]">
+      <div className="flex items-center w-[50%] sm:w-[30%] min-w-[120px] sm:min-w-[180px]">
         {currentPlayingSong ? (
            <>
           <img 
@@ -54,7 +54,7 @@ const Player = () => {
       </div>
 
       {/* Center: Player Controls */}
-      <div className="flex flex-col items-center w-[40%] max-w-[722px]">
+      <div className="flex flex-col items-center w-[50%] sm:w-[40%] max-w-[722px]">
         <div className="flex items-center gap-6 mb-1">
           {/* Previous Button */}
           <button 
@@ -111,7 +111,7 @@ const Player = () => {
       </div>
 
       {/* Right: Volume Controls */}
-      <div className="flex items-center justify-end w-[30%] min-w-[180px] gap-2 text-[#a7a7a7]">
+      <div className="hidden md:flex items-center justify-end w-[30%] min-w-[180px] gap-2 text-[#a7a7a7]">
         <button className="hover:text-white transition" aria-label="Volume">
            <svg role="presentation" height="16" width="16" viewBox="0 0 16 16" fill="currentColor">
               <path d="M9.741.85a.75.75 0 0 1 .375.65v13a.75.75 0 0 1-1.125.65l-6.925-4a3.642 3.642 0 0 1-1.33-4.967 3.639 3.639 0 0 1 1.33-1.332l6.925-4a.75.75 0 0 1 .75 0zm-6.924 5.3a2.139 2.139 0 0 0 0 3.7l5.8 3.35V2.8l-5.8 3.35zm8.683 4.29V5.56a2.75 2.75 0 0 1 0 4.88z"></path>

@@ -19,7 +19,7 @@ const DashboardLayout = () => {
           {/* Left Library Sidebar */}
           <Panel
             defaultSize={20}
-            className="bg-[#121212] rounded-lg flex flex-col overflow-hidden outline-none"
+            className="bg-[#121212] rounded-lg flex-col overflow-hidden outline-none hidden md:flex"
           >
             <Sidebar />
           </Panel>

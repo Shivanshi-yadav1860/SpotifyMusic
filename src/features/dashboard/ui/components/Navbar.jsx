@@ -24,7 +24,7 @@ const Navbar = () => {
 
       {/* Center: Search & Home */}
       <div className="flex items-center gap-2 max-w-[500px] w-full justify-center">
-        <button className="h-12 w-12 rounded-full bg-[#1F1F1F] flex items-center justify-center hover:scale-105 transition">
+        <button className="h-12 w-12 rounded-full bg-[#1F1F1F] items-center justify-center hover:scale-105 transition hidden sm:flex">
           <svg role="img" height="24" width="24" viewBox="0 0 24 24" fill="currentColor">
             <path d="M12.5 3.247a1 1 0 0 0-1 0L4 7.577V20h4.5v-6a1 1 0 0 1 1-1h5a1 1 0 0 1 1 1v6H20V7.577l-7.5-4.33zM3 7.577l8.5-4.908a2 2 0 0 1 2 0l8.5 4.908c.622.36.994 1.03.994 1.745V20a2 2 0 0 1-2 2h-6a1 1 0 0 1-1-1v-6h-4v6a1 1 0 0 1-1 1H5a2 2 0 0 1-2-2V9.322c0-.714.372-1.385.994-1.745z" fillRule="evenodd"></path>
           </svg>
@@ -51,12 +51,12 @@ const Navbar = () => {
       {/* Right: User actions */}
       <div className="flex items-center gap-4 text-gray-400 font-semibold text-[14px]">
         {/* Explore Premium */}
-        <button className="bg-white text-black px-4 py-1.5 rounded-full hover:scale-105 transition font-bold text-[13px]">
+        <button className="bg-white text-black px-4 py-1.5 rounded-full hover:scale-105 transition font-bold text-[13px] hidden lg:block">
           Explore Premium
         </button>
 
         {/* Install App */}
-        <button className="flex items-center gap-1 hover:text-white transition hover:scale-105">
+        <button className="items-center gap-1 hover:text-white transition hover:scale-105 hidden lg:flex">
            <svg role="img" height="16" width="16" viewBox="0 0 16 16" fill="currentColor">
               <path d="M11.53 2.47a.75.75 0 0 1 0 1.06l-4.5 4.5a.75.75 0 0 1-1.06 0l-4.5-4.5a.75.75 0 1 1 1.06-1.06L7 6.44l4.47-4.47a.75.75 0 0 1 1.06 0z"></path>
               <path d="M8 1.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zM8 0a3 3 0 1 1 0 6 3 3 0 0 1 0-6zm0 10.5a.75.75 0 0 1 .75.75v3.25a.75.75 0 0 1-1.5 0v-3.25a.75.75 0 0 1 .75-.75z"></path>
